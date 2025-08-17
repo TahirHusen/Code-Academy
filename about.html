@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Code Academy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #1e1e1e;
+      border-bottom: 1px solid #2a2a2a;
+    }
+    .brand-name {
+      font-size: 1.8rem;
+      color: #00c9e8;
+      font-weight: bold;
+    }
+    .nav-menu {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+    .nav-menu a {
+      color: #ccc;
+      font-weight: 600;
+    }
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: #ff6f91;
+    }
+    .nav-right {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .login-btn {
+      background: #00c9e8;
+      padding: 8px 16px;
+      border-radius: 8px;
+      color: #121212;
+      font-weight: bold;
+    }
+    .search-input {
+      background: #2e2e2e;
+      border: 1px solid #444;
+      padding: 6px 12px;
+      border-radius: 6px;
+      color: #eee;
+    }
+
+  
+    .hero {
+      text-align: center;
+      padding: 70px 20px 40px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      color: #00c9e8;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      color: #ccc;
+      font-size: 1.2rem;
+    }
+
+    
+    .about-content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    .about-box {
+      margin-bottom: 40px;
+    }
+    .about-box h2 {
+      color: #ff6f91;
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .about-box p {
+      color: #bbb;
+      line-height: 1.7;
+    }
+
+    
+    .timeline {
+      border-left: 3px solid #00c9e8;
+      margin: 40px 0;
+      padding-left: 20px;
+    }
+    .timeline-item {
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .timeline-item::before {
+      content: '📍';
+      position: absolute;
+      left: -36px;
+      top: 0;
+    }
+    .timeline-item h3 {
+      color: #00c9e8;
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+    }
+    .timeline-item p {
+      color: #aaa;
+    }
+
+    
+    .testimonials {
+      background: #1a1a1a;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .testimonials h2 {
+      color: #00c9e8;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .testimonial-box {
+      max-width: 800px;
+      margin: auto;
+    }
+    .testimonial {
+      margin-bottom: 30px;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      border-left: 4px solid #ff6f91;
+    }
+    .testimonial p {
+      color: #ccc;
+      font-style: italic;
+    }
+    .testimonial span {
+      display: block;
+      margin-top: 8px;
+      color: #999;
+      font-size: 0.9rem;
+    }
+
+    
+    .footer {
+      text-align: center;
+      padding: 25px 10px;
+      background: #1e1e1e;
+      color: #777;
+      border-top: 1px solid #2a2a2a;
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .timeline {
+        padding-left: 15px;
+      }
+      .timeline-item::before {
+        left: -30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="brand-name">📚 Code Academy</div>
+    <ul class="nav-menu">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a class="active" href="about.html">About Us</a></li>
+      <li><a href="payment.html">Payment</a></li>
+      
+    </ul>
+    <div class="nav-right">
+      <input type="text" class="search-input" placeholder="Search..."/>
+      <a href="login.html" class="login-btn">Login</a>
+    </div>
+  </nav>
+
+  
+  <section class="hero">
+    <h1>About Code Academy</h1>
+    <p>Empowering learners through modern tech education. 💻✨</p>
+  </section>
+
+  
+  <section class="about-content">
+    <div class="about-box">
+      <h2>🎯 Our Mission</h2>
+      <p>To provide affordable, high-quality programming education to everyone, everywhere. We’re building a platform where learners grow from zero to job-ready through interactive lessons, real-world projects, and supportive communities.</p>
+    </div>
+    <div class="about-box">
+      <h2>🌟 Our Vision</h2>
+      <p>We envision a world where coding is as fundamental as math — where anyone, regardless of background, can learn and thrive in the digital world. We're here to make that a reality with a friendly, fun, and flexible learning experience.</p>
+    </div>
+
+    
+    <div class="about-box">
+      <h2>📈 Our Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>2023 - Launched Code Academy</h3>
+          <p>Started with 5 courses and a passion to teach.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2024 - 10,000+ Users</h3>
+          <p>Thanks to our community, we grew fast and added dozens of new lessons.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2025 - You’re Here</h3>
+          <p>Join us in shaping the future of learning. 🚀</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>💬 What Learners Say</h2>
+    <div class="testimonial-box">
+      <div class="testimonial">
+        <p>"The most beginner-friendly platform out there! I built my first website in a week!"</p>
+        <span>- Ayesha, Student</span>
+      </div>
+      <div class="testimonial">
+        <p>"Every lesson feels like a conversation with a mentor. Super intuitive and motivating."</p>
+        <span>- Rahul, Developer</span>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>

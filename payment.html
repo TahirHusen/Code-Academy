@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment | Code Academy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #121214;
+      color: #e4e6eb;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 0;
+      user-select: none;
+    }
+
+    
+    nav {
+      background: #1c1c1e;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #2c2c2e;
+      user-select: none;
+    }
+
+    nav a {
+      color: #e4e6eb;
+      font-size: 1.1rem;
+      text-decoration: none;
+      padding: 8px 16px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ff4081;
+    }
+
+    
+    .container {
+      max-width: 900px;
+      margin: 40px auto 80px;
+      background: #1c1c1e;
+      border-radius: 16px;
+      padding: 40px;
+      display: flex;
+      gap: 40px;
+      box-shadow: 0 8px 24px rgb(53 152 197 / 0.3);
+    }
+
+    .panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .section-title {
+      color: #3598c5;
+      font-weight: 700;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #3598c5;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      user-select: none;
+    }
+
+    .card {
+      background: #292a2d;
+      padding: 24px 28px;
+      border-radius: 12px;
+      box-shadow: inset 0 0 10px rgb(53 152 197 / 0.1);
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 16px;
+    }
+
+    label {
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #c7c9d9;
+      user-select: none;
+    }
+
+    select, input {
+      background: #1c1c1e;
+      border: 2px solid #444657;
+      padding: 12px 16px;
+      border-radius: 8px;
+      color: #e4e6eb;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+      font-weight: 400;
+    }
+
+    select:focus, input:focus {
+      border-color: #3598c5;
+      outline: none;
+    }
+
+    .amount-display {
+      background: #121214;
+      border: 2px solid #3598c5;
+      border-radius: 8px;
+      padding: 16px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #3598c5;
+      text-align: center;
+      margin-top: 8px;
+      user-select: text;
+    }
+
+    .payment-methods {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      user-select: none;
+    }
+
+    .payment-method {
+      flex: 1 1 30%;
+      background: #121214;
+      border: 2px solid #444657;
+      border-radius: 10px;
+      padding: 16px;
+      font-weight: 600;
+      color: #c7c9d9;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.3s ease;
+      user-select: none;
+    }
+
+    .payment-method input {
+      display: none;
+    }
+
+    .payment-method.checked, .payment-method:hover {
+      border-color: #3598c5;
+      background: #2c3e50;
+      color: #d1e7f2;
+    }
+
+    .payment-icon {
+      font-size: 1.5rem;
+    }
+
+    button.pay-btn {
+      margin-top: 20px;
+      background: #3598c5;
+      color: #121214;
+      font-weight: 700;
+      padding: 16px;
+      font-size: 1.2rem;
+      border-radius: 40px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      user-select: none;
+    }
+
+    button.pay-btn:hover {
+      background: #287da5;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        flex-direction: column;
+        padding: 30px;
+      }
+      .amount-display {
+        font-size: 1.1rem;
+        padding: 12px;
+      }
+      nav {
+        justify-content: flex-start;
+      }
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 0.9rem;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="home.html"><h3>🏠 Home</h3></a>
+  </nav>
+
+  <div class="container">
+    <div class="panel">
+      <h2 class="section-title">Course Selection</h2>
+      <div class="card">
+        <div class="form-group">
+          <label for="course">Select Course</label>
+          <select id="course" required>
+            <option value="" disabled selected>Choose a course</option>
+            <option value="html-css">HTML & CSS - ₹1999</option>
+            <option value="js">JavaScript - ₹2999</option>
+            <option value="dotnet">.NET - ₹3999</option>
+            <option value="java">Java - ₹3999</option>
+            <option value="python">Python - ₹4999</option>
+            <option value="full stack">Full Stack - ₹6599</option> <!-- ✅ Already present -->
+          </select>
+        </div>
+        <div class="amount-display" id="amountDisplay">Amount: ₹0</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2 class="section-title">Payment Information</h2>
+      <form id="paymentForm" novalidate>
+        <div class="card">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required placeholder="example@mail.com" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" required minlength="10" maxlength="10" pattern="\d{10}" placeholder="Mobile number" />
+          </div>
+          <fieldset style="border:none; margin-bottom:16px;">
+            <legend style="font-weight:700; color:#3598c5; user-select:none;">Payment Method</legend>
+            <div class="payment-methods">
+              <div class="payment-method">
+                <input type="radio" id="gpay" name="payment" value="Google Pay" required />
+                <label for="gpay"><span class="payment-icon">🟢</span>Google Pay</label>
+              </div>
+              <div class="payment-method">
+                <input type="radio" id="phonepe" name="payment" value="PhonePe" />
+                <label for="phonepe"><span class="payment-icon">📱</span>PhonePe</label>
+              </div>
+              <div class="payment-method">
+                <input type="radio" id="paytm" name="payment" value="Paytm" />
+                <label for="paytm"><span class="payment-icon">💰</span>Paytm</label>
+              </div>
+            </div>
+          </fieldset>
+          <button type="submit" class="pay-btn">Pay Now</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const prices = {
+      'html-css': 1999,
+      'js': 2999,
+      'dotnet': 3999,
+      'java': 3999,
+      'python': 4999,
+      'full stack': 6599 // ✅ Full Stack added here
+    };
+
+    const courseEl = document.getElementById('course');
+    const amountEl = document.getElementById('amountDisplay');
+    const form = document.getElementById('paymentForm');
+    const payBtn = form.querySelector('button.pay-btn');
+    const methodDivs = document.querySelectorAll('.payment-method');
+
+    methodDivs.forEach(div => {
+      div.addEventListener('click', () => {
+        const radio = div.querySelector('input[type="radio"]');
+        radio.checked = true;
+        updateMethods();
+      });
+    });
+
+    function updateMethods() {
+      methodDivs.forEach(div => {
+        const radio = div.querySelector('input[type="radio"]');
+        div.classList.toggle('checked', radio.checked);
+      });
+    }
+    updateMethods();
+
+    courseEl.addEventListener('change', () => {
+      const value = courseEl.value;
+      const price = prices[value] || 0;
+      amountEl.textContent = `Amount: ₹${price}`;
+      payBtn.textContent = price ? `Pay Now ₹${price}` : 'Pay Now';
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        alert('Please complete all required fields correctly.');
+        return;
+      }
+      const amountText = amountEl.textContent;
+      const name = form.name.value.trim();
+      const curso = courseEl.options[courseEl.selectedIndex].text;
+      const method = form.payment.value;
+
+      alert(
+        `Hi ${name},\nYou selected:\n${curso}\n${amountText}\nPayment via: ${method}\nProceeding with payment...`
+      );
+      form.reset();
+      amountEl.textContent = 'Amount: ₹0';
+      payBtn.textContent = 'Pay Now';
+      updateMethods();
+    });
+  </script>
+</body>
+</html>

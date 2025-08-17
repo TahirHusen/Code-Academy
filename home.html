@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Code Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<style>
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e1e1e;
+  padding: 15px 30px;
+  border-bottom: 2px solid #333;
+  flex-wrap: wrap;
+}
+
+.nav-left {
+  flex: 1;
+}
+
+.brand-name {
+  font-size: 1.8rem;
+  color: #00e5ff;
+}
+
+.nav-center {
+  flex: 2;
+  text-align: center;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  color: #cccccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #ff4081;
+}
+
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  background-color: #2c2c2c;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+.login-btn {
+  background-color: #00e5ff;
+  color: #121212;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: #00e5ff;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #bbb;
+  max-width: 700px;
+  margin: 0 auto 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  text-decoration: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background-color: #00e5ff;
+  color: #121212;
+}
+
+.btn-primary:hover {
+  background-color: #00bcd4;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #ff4081;
+  color: #ff4081;
+}
+
+.btn-secondary:hover {
+  background-color: #ff4081;
+  color: white;
+}
+
+
+.courses-preview {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.courses-preview h3 {
+  color: #ff4081;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.course-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+  border-left: 5px solid #00e5ff;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-left-color: #ff4081;
+}
+
+.card h4 {
+  font-size: 1.3rem;
+  color: #00e5ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+
+.features {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.features h3 {
+  text-align: center;
+  font-size: 2rem;
+  color: #00e5ff;
+  margin-bottom: 25px;
+}
+
+.features ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.features li {
+  background-color: #1e1e1e;
+  padding: 15px 20px;
+  border-left: 4px solid #ff4081;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1e1e1e;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+
+</style>
+
+<body>
+  
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <h1 class="brand-name">📚 Code Academy</h1>
+      </div>
+      <div class="nav-center">
+        <ul class="nav-menu">
+          <li><a class="active" href="home.html"> Home</a></li>
+          <li><a href="courses.html"> Courses</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="payment.html">Payment</a></li>
+          
+        </ul>
+      </div>
+      <div class="nav-right">
+        <input type="text" class="search-input" placeholder="Search courses..." />
+        <a href="login.html" class="login-btn">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  
+  <section class="hero">
+    <div class="hero-content">
+      <h2>🚀 Learn to Code the Smart Way</h2>
+      <p>Master in-demand languages like <strong>HTML, CSS, JS, Java, Python, .NET</strong> & more at your own pace with interactive lessons, quizzes, and hands-on projects!</p>
+      <div class="hero-buttons">
+        <a href="courses.html" class="btn-primary">🎓 Browse Courses</a>
+        <a href="about.html" class="btn-secondary">💬 About Us</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="courses-preview">
+    <h3>🔥 Popular Courses</h3>
+    <div class="course-cards">
+      <div class="card">
+        <h4>💻 HTML & CSS</h4>
+        <p>Start your web dev journey. Learn how to structure and style beautiful websites.</p>
+        
+      </div>
+      <div class="card">
+        <h4>🧠 JavaScript</h4>
+        <p>Make your websites interactive and dynamic with modern JavaScript.</p>
+      </div>
+      <div class="card">
+        <h4>🐍 Python</h4>
+        <p>Get into data science, automation, and AI with beginner-friendly Python courses.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="features">
+    <h3>✨ Why Choose Code Academy?</h3>
+    <ul>
+      <li>✔️ Interactive Coding Challenges</li>
+      <li>✔️ Real Projects & Portfolios</li>
+      <li>✔️ Certificates Upon Completion</li>
+      <li>✔️ Expert Instructors & Community</li>
+    </ul>
+  </section>
+
+  
+  <footer class="footer">
+    <p>&copy; 2025 📚 Code Academy. Built with ❤️ for learners worldwide.</p>
+  </footer>
+</body>
+</html>

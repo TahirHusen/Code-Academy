@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Courses | Code Academy</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top left, #1e1e1e, #121212);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: rgba(30, 30, 30, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #333;
+      flex-wrap: wrap;
+    }
+
+    .brand-name {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #00e5ff;
+    }
+
+    .nav-center {
+      flex: 2;
+      text-align: center;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .nav-menu a {
+      color: #ccc;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-menu a:hover {
+      color: #ff4081;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-input {
+      padding: 6px 10px;
+      border-radius: 6px;
+      background-color: #2e2e2e;
+      border: 1px solid #444;
+      color: #fff;
+    }
+
+    .login-btn {
+      background: linear-gradient(135deg, #00e5ff, #00bcd4);
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-weight: bold;
+      color: #121212;
+      transition: 0.3s;
+    }
+
+   
+
+    
+    .courses-header {
+      text-align: center;
+      padding: 60px 20px 20px;
+    }
+
+    .courses-header h2 {
+      font-size: 2.8rem;
+      color: #00e5ff;
+      margin-bottom: 10px;
+    }
+
+    .courses-header p {
+      font-size: 1.1rem;
+      color: #bbb;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    
+    .courses-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 50px 30px;
+    }
+
+    .course-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      border: 1px solid #333;
+      padding: 25px 20px;
+      width: 280px;
+      transition: transform 0.3s, border 0.3s;
+      backdrop-filter: blur(10px);
+    }
+
+    .course-card:hover {
+      transform: translateY(-8px);
+      border-color: #ff4081;
+    }
+
+    .course-icon {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #00e5ff;
+    }
+
+    .course-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #ff4081;
+    }
+
+    .course-card p {
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    .course-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #00e5ff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .course-card a:hover {
+      color: #ff4081;
+    }
+
+
+    .footer {
+      text-align: center;
+      padding: 25px 10px;
+      background-color: #1e1e1e;
+      color: #888;
+      border-top: 1px solid #333;
+      font-size: 0.9rem;
+    }
+
+    
+    @media (max-width: 768px) {
+      .nav-center {
+        margin: 15px 0;
+      }
+
+      .courses-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="brand-name">📚 Code Academy</div>
+
+    <div class="nav-center">
+      <ul class="nav-menu">
+        <li><a href="home.html">Home</a></li>
+        <li><a class="active" href="courses.html">Courses</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="payment.html">Payment</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-right">
+      <input type="text" class="search-input" placeholder="Search courses..." />
+      <a href="login.html" class="login-btn">Login</a>
+    </div>
+  </nav>
+
+  
+  <section class="courses-header">
+    <h2>🎓 Explore Our Courses</h2>
+    <p>Kickstart your coding journey with hands-on learning, expert support, and real-world projects.</p>
+  </section>
+
+
+  <section class="courses-grid">
+    <div class="course-card">
+      <div class="course-icon">💻</div>
+      <h3>HTML & CSS</h3>
+      <p>Build beautiful, responsive websites from scratch with solid web fundamentals.</p>
+      <a href="LM-html.html">Learn More</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-icon">🧠</div>
+      <h3>JavaScript</h3>
+      <p>Add interactivity and dynamic features to your websites using modern JavaScript.</p>
+      <a href="LM-JS.html">Learn More</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-icon">🐍</div>
+      <h3>Python</h3>
+      <p>Great for beginners! Automate tasks, build apps, and dive into data science.</p>
+      <a href="LM-python.html">Learn More</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-icon">☕</div>
+      <h3>Java</h3>
+      <p>Learn object-oriented programming and backend development with Java.</p>
+      <a href="LM-java.html">Learn More</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-icon">🔧</div>
+      <h3>.NET</h3>
+      <p>Develop enterprise-grade applications using the powerful .NET platform.</p>
+      <a href="LM-net.html">Learn More</a>
+    </div>
+
+    <div class="course-card">
+      <div class="course-icon">🌐</div>
+      <h3>Full Stack</h3>
+      <p>Master both frontend and backend technologies and become a full-stack developer.</p>
+      <a href="LM-fullstack.html">Learn More</a>
+    </div>
+  </section>
+
+
+</body>
+</html>

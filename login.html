@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login / Sign Up | Code Academy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #121214;
+      color: #e4e6eb;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .home-button {
+      background: #3898c5;
+      color: #121214;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      margin-bottom: 30px;
+    }
+
+    .home-button:hover {
+      background: #2f7fa8;
+    }
+
+    .container {
+      background: #1c1c1e;
+      border-radius: 20px;
+      display: flex;
+      overflow: hidden;
+      max-width: 1000px;
+      width: 100%;
+      box-shadow: 0 8px 24px rgba(53, 152, 197, 0.25);
+    }
+
+    .panel {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-right: 1px solid #2c2c2e;
+    }
+
+    .panel:last-child {
+      border-right: none;
+    }
+
+    h2 {
+      color: #3598c5;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #c7c9d9;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 2px solid #3a3a3c;
+      background-color: #1c1c1e;
+      color: #e4e6eb;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #3598c5;
+    }
+
+    button {
+      background: #3598c5;
+      color: #121214;
+      padding: 12px 20px;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #287da5;
+    }
+
+    .switch {
+      margin-top: 16px;
+      font-size: 0.95rem;
+      color: #a9abb5;
+    }
+
+    .switch a {
+      color: #3598c5;
+      text-decoration: none;
+      font-weight: 500;
+      margin-left: 6px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .panel {
+        border-right: none;
+        border-bottom: 1px solid #2c2c2e;
+      }
+
+      .panel:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <button class="home-button" onclick="location.href='home.html'">🏠 Home</button>
+
+  <div class="container">
+    
+    <div class="panel" id="loginPanel">
+      <h2>🔐 Login</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" required />
+        </div>
+        <button type="submit">Log In</button>
+        <div class="switch">Don't have an account?
+          <a onclick="togglePanels('signup')">Sign Up</a>
+        </div>
+      </form>
+    </div>
+
+    
+    <div class="panel" id="signupPanel">
+      <h2>📝 Sign Up</h2>
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" placeholder="Create a password" required />
+        </div>
+        <button type="submit">Sign Up</button>
+        <div class="switch">Already have an account?
+          <a onclick="togglePanels('login')">Log In</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function togglePanels(target) {
+      const loginPanel = document.getElementById('loginPanel');
+      const signupPanel = document.getElementById('signupPanel');
+
+      if (target === 'signup') {
+        loginPanel.style.display = 'none';
+        signupPanel.style.display = 'flex';
+      } else {
+        signupPanel.style.display = 'none';
+        loginPanel.style.display = 'flex';
+      }
+    }
+
+    
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('🔓 Login successful!');
+    });
+
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('✅ Sign-up complete! You can now log in.');
+    });
+
+  
+    togglePanels('login');
+  </script>
+
+</body>
+</html>

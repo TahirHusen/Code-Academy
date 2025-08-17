@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JavaScript | Learn More</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top left, #1e1e1e, #121212);
+      color: #fff;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.04);
+      padding: 50px 35px;
+      border-radius: 15px;
+      border: 1px solid #333;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 20px rgba(255, 64, 129, 0.15);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      color: #ff4081;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-bottom: 30px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      color: #ccc;
+    }
+
+    .section-title {
+      color: #00e5ff;
+      font-size: 1.4rem;
+      margin: 30px 0 10px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      text-align: center;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .back-btn {
+      background: linear-gradient(135deg, #ff4081, #ff669a);
+      color: white;
+    }
+
+    .back-btn:hover {
+      background: #00e5ff;
+      color: #121212;
+      transform: scale(1.05);
+    }
+
+    .buy-btn {
+      background: linear-gradient(135deg, #00e5ff, #00bcd4);
+      color: #121212;
+    }
+
+    .buy-btn:hover {
+      background: #ff4081;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        padding: 30px 20px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧠 Learn JavaScript</h1>
+    <p>
+      JavaScript is the language of the web — essential for making websites interactive and dynamic. Whether you're building animations,
+      validating forms, or connecting to APIs, JavaScript is your go-to tool. This course will guide you from fundamentals to real-world applications.
+    </p>
+
+    <h2 class="section-title">📚 What You'll Learn:</h2>
+    <ul>
+      <li>JavaScript syntax, variables, and data types</li>
+      <li>Functions, loops, and conditionals</li>
+      <li>DOM manipulation and event handling</li>
+      <li>Working with APIs and asynchronous JavaScript (fetch, async/await)</li>
+      <li>JavaScript ES6+ features (arrow functions, template literals, destructuring)</li>
+      <li>Basic debugging and best practices</li>
+    </ul>
+
+    <h2 class="section-title">🛠️ Tools & Technologies:</h2>
+    <ul>
+      <li>Browser Developer Tools (Console, Inspector)</li>
+      <li>VS Code and Live Server</li>
+      <li>Online sandboxes like CodePen, JSFiddle</li>
+      <li>Intro to libraries like jQuery (optional)</li>
+    </ul>
+
+    <h2 class="section-title">🎯 Outcomes:</h2>
+    <ul>
+      <li>Create interactive websites and apps</li>
+      <li>Understand how modern web development works</li>
+      <li>Be ready to learn frontend frameworks like React, Vue, or Angular</li>
+      <li>Build confidence to tackle projects like calculators, sliders, and games</li>
+    </ul>
+
+    <div class="buttons">
+      <a href="courses.html" class="btn back-btn">← Back to Courses</a>
+      <a href="payment.html" class="btn buy-btn">Buy Course →</a>
+    </div>
+  </div>
+
+</body>
+</html>

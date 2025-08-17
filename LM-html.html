@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML & CSS | Learn More</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top left, #1e1e1e, #121212);
+      color: #fff;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.04);
+      padding: 50px 35px;
+      border-radius: 15px;
+      border: 1px solid #333;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 20px rgba(255, 64, 129, 0.15);
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      color: #ff4081;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      margin-bottom: 30px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      color: #ccc;
+    }
+
+    .section-title {
+      color: #00e5ff;
+      font-size: 1.4rem;
+      margin: 30px 0 10px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      text-align: center;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .back-btn {
+      background: linear-gradient(135deg, #ff4081, #ff669a);
+      color: white;
+    }
+
+    .back-btn:hover {
+      background: #00e5ff;
+      color: #121212;
+      transform: scale(1.05);
+    }
+
+    .buy-btn {
+      background: linear-gradient(135deg, #00e5ff, #00bcd4);
+      color: #121212;
+    }
+
+    .buy-btn:hover {
+      background: #ff4081;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        padding: 30px 20px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💻 Learn HTML & CSS</h1>
+    <p>
+      HTML & CSS are the backbone of web development. With them, you can design and build clean, responsive, and accessible websites.
+      This course is perfect for beginners and those looking to sharpen their frontend development skills.
+    </p>
+
+    <h2 class="section-title">📚 What You'll Learn:</h2>
+    <ul>
+      <li>Semantic HTML structure and best practices</li>
+      <li>CSS fundamentals: colors, typography, spacing, and box model</li>
+      <li>Modern layouts with Flexbox and CSS Grid</li>
+      <li>Responsive design with media queries</li>
+      <li>Animations and transitions to enhance UX</li>
+      <li>Building real-world projects (landing pages, portfolios)</li>
+    </ul>
+
+    <h2 class="section-title">🛠️ Tools & Technologies:</h2>
+    <ul>
+      <li>VS Code or any code editor of your choice</li>
+      <li>Live Server extension for real-time preview</li>
+      <li>Google Fonts, Font Awesome</li>
+      <li>Developer Tools in your browser</li>
+    </ul>
+
+    <h2 class="section-title">🎯 Outcomes:</h2>
+    <ul>
+      <li>Build responsive, accessible websites from scratch</li>
+      <li>Create personal or freelance web design projects</li>
+      <li>Prepare for frontend frameworks like Bootstrap, Tailwind, or React</li>
+    </ul>
+
+    <div class="buttons">
+      <a href="courses.html" class="btn back-btn">← Back to Courses</a>
+      <a href="payment.html" class="btn buy-btn">Buy Course →</a>
+    </div>
+  </div>
+
+</body>
+</html>
